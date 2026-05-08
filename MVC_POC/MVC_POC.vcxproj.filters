@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <!-- 최상위 필터 -->
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx</Extensions>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx</Extensions>
+    </Filter>
+    <!-- 소스 파일 하위 필터 -->
+    <Filter Include="소스 파일\repository">
+      <UniqueIdentifier>{A1B2C3D4-0001-0001-0001-000000000001}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\service">
+      <UniqueIdentifier>{A1B2C3D4-0001-0001-0001-000000000002}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\view">
+      <UniqueIdentifier>{A1B2C3D4-0001-0001-0001-000000000003}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\controller">
+      <UniqueIdentifier>{A1B2C3D4-0001-0001-0001-000000000004}</UniqueIdentifier>
+    </Filter>
+    <!-- 헤더 파일 하위 필터 -->
+    <Filter Include="헤더 파일\model">
+      <UniqueIdentifier>{A1B2C3D4-0001-0001-0001-000000000005}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\repository">
+      <UniqueIdentifier>{A1B2C3D4-0001-0001-0001-000000000006}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\service">
+      <UniqueIdentifier>{A1B2C3D4-0001-0001-0001-000000000007}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\view">
+      <UniqueIdentifier>{A1B2C3D4-0001-0001-0001-000000000008}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\controller">
+      <UniqueIdentifier>{A1B2C3D4-0001-0001-0001-000000000009}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+
+  <!-- ==================== 소스 파일 배치 ==================== -->
+  <ItemGroup>
+    <ClCompile Include="..\src\main.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <!-- repository -->
+    <ClCompile Include="..\src\repository\SampleRepository.cpp">
+      <Filter>소스 파일\repository</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\repository\OrderRepository.cpp">
+      <Filter>소스 파일\repository</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\repository\InventoryRepository.cpp">
+      <Filter>소스 파일\repository</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\repository\ProductionRepository.cpp">
+      <Filter>소스 파일\repository</Filter>
+    </ClCompile>
+    <!-- service -->
+    <ClCompile Include="..\src\service\SampleService.cpp">
+      <Filter>소스 파일\service</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\service\OrderService.cpp">
+      <Filter>소스 파일\service</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\service\MonitorService.cpp">
+      <Filter>소스 파일\service</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\service\ProductionService.cpp">
+      <Filter>소스 파일\service</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\service\ReleaseService.cpp">
+      <Filter>소스 파일\service</Filter>
+    </ClCompile>
+    <!-- view -->
+    <ClCompile Include="..\src\view\MainView.cpp">
+      <Filter>소스 파일\view</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\view\SampleView.cpp">
+      <Filter>소스 파일\view</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\view\OrderView.cpp">
+      <Filter>소스 파일\view</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\view\MonitorView.cpp">
+      <Filter>소스 파일\view</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\view\ProductionView.cpp">
+      <Filter>소스 파일\view</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\view\ReleaseView.cpp">
+      <Filter>소스 파일\view</Filter>
+    </ClCompile>
+    <!-- controller -->
+    <ClCompile Include="..\src\controller\SampleController.cpp">
+      <Filter>소스 파일\controller</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\controller\OrderController.cpp">
+      <Filter>소스 파일\controller</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\controller\MonitorController.cpp">
+      <Filter>소스 파일\controller</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\controller\ProductionController.cpp">
+      <Filter>소스 파일\controller</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\controller\ReleaseController.cpp">
+      <Filter>소스 파일\controller</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\controller\MainController.cpp">
+      <Filter>소스 파일\controller</Filter>
+    </ClCompile>
+  </ItemGroup>
+
+  <!-- ==================== 헤더 파일 배치 ==================== -->
+  <ItemGroup>
+    <!-- model -->
+    <ClInclude Include="..\src\model\OrderStatus.h">
+      <Filter>헤더 파일\model</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\model\Sample.h">
+      <Filter>헤더 파일\model</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\model\Order.h">
+      <Filter>헤더 파일\model</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\model\ProductionJob.h">
+      <Filter>헤더 파일\model</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\model\ApprovalResult.h">
+      <Filter>헤더 파일\model</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\model\SystemStats.h">
+      <Filter>헤더 파일\model</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\model\MonitorData.h">
+      <Filter>헤더 파일\model</Filter>
+    </ClInclude>
+    <!-- repository -->
+    <ClInclude Include="..\src\repository\SampleRepository.h">
+      <Filter>헤더 파일\repository</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\repository\OrderRepository.h">
+      <Filter>헤더 파일\repository</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\repository\InventoryRepository.h">
+      <Filter>헤더 파일\repository</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\repository\ProductionRepository.h">
+      <Filter>헤더 파일\repository</Filter>
+    </ClInclude>
+    <!-- service -->
+    <ClInclude Include="..\src\service\SampleService.h">
+      <Filter>헤더 파일\service</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\service\OrderService.h">
+      <Filter>헤더 파일\service</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\service\MonitorService.h">
+      <Filter>헤더 파일\service</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\service\ProductionService.h">
+      <Filter>헤더 파일\service</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\service\ReleaseService.h">
+      <Filter>헤더 파일\service</Filter>
+    </ClInclude>
+    <!-- view -->
+    <ClInclude Include="..\src\view\ConsoleUtils.h">
+      <Filter>헤더 파일\view</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\view\MainView.h">
+      <Filter>헤더 파일\view</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\view\SampleView.h">
+      <Filter>헤더 파일\view</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\view\OrderView.h">
+      <Filter>헤더 파일\view</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\view\MonitorView.h">
+      <Filter>헤더 파일\view</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\view\ProductionView.h">
+      <Filter>헤더 파일\view</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\view\ReleaseView.h">
+      <Filter>헤더 파일\view</Filter>
+    </ClInclude>
+    <!-- controller -->
+    <ClInclude Include="..\src\controller\SampleController.h">
+      <Filter>헤더 파일\controller</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\controller\OrderController.h">
+      <Filter>헤더 파일\controller</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\controller\MonitorController.h">
+      <Filter>헤더 파일\controller</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\controller\ProductionController.h">
+      <Filter>헤더 파일\controller</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\controller\ReleaseController.h">
+      <Filter>헤더 파일\controller</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\controller\MainController.h">
+      <Filter>헤더 파일\controller</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
